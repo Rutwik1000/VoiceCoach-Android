@@ -10,6 +10,8 @@ VoiceCoach is a fully offline Android app that gives you real-time, private spee
 
 | | |
 |---|---|
+| **Video submission** | https://youtu.be/aRWYC1eoWGI |
+| **Live demo** | https://www.youtube.com/watch?v=IHVq5pFJwWM |
 | **APK** | [Download from Releases](../../releases/latest) |
 | **Tested device** | Samsung Galaxy S21 (Android 13, 8 GB RAM, Snapdragon 888) |
 | **Avg latency** | 6.3 s/turn (5.8 s Pixel 7 · 8.1 s Redmi Note 10) |

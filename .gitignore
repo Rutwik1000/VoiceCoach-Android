@@ -1,0 +1,30 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Large binary model files — download separately, not tracked in git
+*.onnx
+*.litertlm
+*.aar
+app/libs/classes.jar
+app/libs/com/
+
+# Generated / build artifacts
+app/build/
+build/
+.kotlin/
+.claude/settings.local.json
+app/libs/*.zip
+.firecrawl/
